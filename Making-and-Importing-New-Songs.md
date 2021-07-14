@@ -1,5 +1,3 @@
-# This guide is for versions up to v25v3. v26 introduces an overhaul to the note system; please see the new guide for v26 and later.
-
 ## Step 1 - Making the actual beatmap
 *If you are importing a beatmap from somewhere else and already have the JSON file, skip this step.*
 
@@ -9,7 +7,7 @@ Head to [the official game](https://ninja-muffin24.itch.io/funkin) and load it u
 
 Once you're in the song, hit <b>7</b> on your keyboard. Bam! It's a song editor!
 
-<img src="https://i.imgur.com/8HLrI6o.png" width="500px"></img><
+<img src="https://i.imgur.com/8HLrI6o.png" width="500px"></img>
 
 Now there's a lot of stuff in here, and I wouldn't do it justice by explaining everything about it. But here's [a good guide on how to get started with it](https://www.youtube.com/watch?v=BstyEfnXdKM).
 
@@ -20,14 +18,21 @@ When you're done, hit "Save" in the Song tab. It should download a JSON file, li
 Now, what do we do with this JSON? Well...
 
 ## Step 2 - Converting your song map
-Visit [the converter again](https://cabalex.github.io/fnf-song-converter) and click "Upload your file...". Select your beatmap JSON. If everything went smoothly, it should look something like this:
+Visit [the converter again](https://cabalex.github.io/fnf-song-converter). You'll see a dropdown next to the upload button for "expanded note handling":
+* If you're converting a normal song beatmap, ignore the dropdown- it doesn't matter.
+* If you're converting a mod beatmap that uses notes outside of the normal range (e.g. Tricky Mod's halo notes), you have three options:
+  * **Limit to default range (0-7)** - Limits the notes to 0-7. This means that unexpected notes will be converted to be hittable notes by looping back to the vanilla range. This may not be what you want in all cases (e.g. Shaggy mod, where the "8th" middle note will just be the left arrow).
+  * **Ignore unexpected notes** - Notes outside of the vanilla range (0-7) will be ignored completely, and won't show up in the Scratch beatmap.
+  * **Allow all notes (EXPERIMENTAL)** - Allows all notes as they are. Due to differences between how mods handle notes outside the vanilla range, __the Scratch project will not handle these notes by itself!__ You must implement it manually, or use a remix that has this built in.
+
+Click "Upload your file...". Select your beatmap JSON. If everything went smoothly, it should look something like this:
 
 <img src="https://i.imgur.com/BS0G7qS.png" width="750px"></img>
 
 Click "Download". **Take note of the BPM!** It'll be important later.
 
 Now, you'll have a text file downloaded. Don't worry, we're like halfway there!
-## STEP 3 | Importing your song map
+## Step 3 | Importing your song map
 
 Go to your remixed version of the Friday Night Funkin' Scratch project. Scroll down to variables and click "Make a List". You guessed it, this'll be where your song beatmap will be imported!
 
@@ -45,7 +50,7 @@ If everything worked out, you should have a respectable looking beatmap in the g
 
 <img src="https://i.imgur.com/53Bc1eo.png" width="300px"></img>
 
-## STEP 4 | Configuring the rest
+## Step 4 | Configuring the rest
 
 Show the "_songlist" list, and then add your song name to it. **Your song must be all lowercase and consist of letters/numbers/spaces only! It also must be different from the other songs in the list, or else you'll have problems.** Other characters won't show up.
 
@@ -76,7 +81,7 @@ That's mostly the complicated parts over with! All you just have to do is import
 
 If you have a vocal track, go to the vocalHandler and add it there in the same way, just now with your vocal track instead of your instrumental track.
 
-## STEP 5 | Testing your map / you're done!
+## Step 5 | Testing your map / you're done!
 
 Start the game, and try your map out! It should be exactly as you've set it up. Share it with the world, and have everyone gasp at your amazingness! You have my approval- you sat through this guide, after all.
 
