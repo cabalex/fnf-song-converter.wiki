@@ -24,6 +24,7 @@ Visit [the converter again](https://cabalex.github.io/fnf-song-converter). You'l
   * **Limit to default range (0-7)** - Limits the notes to 0-7. This means that unexpected notes will be converted to be hittable notes by looping back to the vanilla range. This may not be what you want in all cases (e.g. Shaggy mod, where the "8th" middle note will just be the left arrow).
   * **Ignore unexpected notes** - Notes outside of the vanilla range (0-7) will be ignored completely, and won't show up in the Scratch beatmap.
   * **Allow all notes (EXPERIMENTAL)** - Allows all notes as they are. Due to differences between how mods handle notes outside the vanilla range, __the Scratch project will not handle these notes by itself!__ You must implement it manually, or use a remix that has this built in.
+  * **Allow all notes without modifications (EXPERIMENTAL)** - Allows all notes without adapting their positions to 1P or 2P. Generally, you would want to check this if the mod does not add a multiple of 8 notes (4 for 1P, 4 for 2P).
 
 Click "Upload your file...". Select your beatmap JSON. If everything went smoothly, it should look something like this:
 
