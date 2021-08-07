@@ -41,7 +41,7 @@ Add your own block to the end of it like so, and rename the `1P =` if block to y
 Then, it's time to set some parameters! Here's the ones you can use and what they do.
 * bfX - Sets a custom X position. You should probably set this on a per-stage basis, so don't use this here.
 * bfY - Sets a custom Y position. You should probably set this on a per-stage basis, so don't use this here.
-* bfZ - Sets a custom size for BF (e.g. 70 is the default, 275 for pixel BF).
-* bfSpriteOffset - Your sprite offset of **Costume #0, or the first "note down" costume**.
+* bfZ - Sets a custom size for BF (e.g. 70 is the default, 275 for pixel BF). This is required for your sprite to actually show up!
+* bfSpriteOffset - Your sprite offset of **Costume #0, or the first "note down" costume**. This is required for your sprite to actually show up!
 
 Once you've done all that, you're pretty much set! Set it to your OC, or whatever people do these days. Have fun with it!
