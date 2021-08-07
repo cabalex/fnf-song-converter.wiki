@@ -1,7 +1,7 @@
 **This guide is for 2P only, BF and GF work a bit differently.**
 
-Go to Pico's sprite, and copy it. This is the easiest way I've found to make a new character. Then, delete all of Pico's sprites and import your own in this pattern:
-|Sprite #|Sprite Name
+Go to Pico's sprite, and copy it. This is the easiest way I've found to make a new character. Then, delete all of Pico's costumes and import your own in this pattern:
+|Costume #|Costume Name
 |-|-
 |1|Note down
 |2|Note down 2
