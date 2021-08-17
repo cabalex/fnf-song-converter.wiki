@@ -76,11 +76,9 @@ Now, the... finnicky part. Go to the "songHandler" sprite, and scroll all the wa
 
 ***
 
-That's mostly the complicated parts over with! All you just have to do is import your songs. Go to the Sounds tab of the songHandler sprite and import your song (Note: if you have a vocal track, do not import it here!). Then, to the upper left of the script you just made, you'll find the Song loader script. Add onto it like so (of course, replacing your song name and your song music):
+That's mostly the complicated parts over with! All you just have to do is import your songs. Go to the Sounds tab of the songHandler sprite and import your song (Note: if you have a vocal track, do not import it here!). The song must be named `<song name>_Inst` and is **case sensitive**. For example, if your song was `mysong` in the menu, it would be named `mysong_Inst`.
 
-<img src="https://i.imgur.com/ntbd2Jl.png" width="300px"></img>
-
-If you have a vocal track, go to the vocalHandler and add it there in the same way, just now with your vocal track instead of your instrumental track.
+If you have a vocal track, go to the vocalHandler and add it there in the same way, just now with your vocal track instead of your instrumental track. In this example, it would be `mysong_Voices`.
 
 ## Step 5 | Testing your map / you're done!
 
