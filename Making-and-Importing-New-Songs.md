@@ -1,4 +1,4 @@
-## Step 1 - Making the actual beatmap
+## Step 1 | Making the actual beatmap
 *If you are importing a beatmap from somewhere else and already have the JSON file, skip this step.*
 
 The Scratch project doesn't really have a clean way of making songs [yet], and the lists are a bit tedious to work with! Don't worry, it's not as bad as it seems. **The easiest way to create song maps is through the official Friday Night Funkin' song editor, built into the game.**
@@ -17,7 +17,7 @@ When you're done, hit "Save" in the Song tab. It should download a JSON file, li
 
 Now, what do we do with this JSON? Well...
 
-## Step 2 - Converting your song map
+## Step 2 | Converting your song map
 Visit [the converter again](https://cabalex.github.io/fnf-song-converter). You'll see a dropdown next to the upload button for "expanded note handling":
 * If you're converting a normal song beatmap, ignore the dropdown- it doesn't matter.
 * If you're converting a mod beatmap that uses notes outside of the normal range (e.g. Tricky Mod's halo notes), you have three options:
@@ -85,3 +85,11 @@ If you have a vocal track, go to the vocalHandler and add it there in the same w
 Start the game, and try your map out! It should be exactly as you've set it up. Share it with the world, and have everyone gasp at your amazingness! You have my approval- you sat through this guide, after all.
 
 Note that this is the basics; I didn't go over how to make multiple difficulties, or other complex stuff, but this should get you started in the world of modding a Scratch recreation of the game. Good luck!
+
+### Footnote for `momdad` characters
+
+For `momdad` (Week 5), there's one more step to fully making your song beatmap, and that is the song "events". In both the `mom` and `dad` sprites, you'll find a "checkCurrentEvent" custom block. Under this, add this to the bottom (replacing `your_song_name` with your song name, `your_song_name_events` with the list of your song's events, and replacing the "set tmp to 1" with this script)
+
+![image](https://i.imgur.com/P0YMP0o.png)
+
+**How do I make this events list?** Each "event" in the events list dictates a switch between the mom singing and the dad singing. For example, in `cocoa`, the `dad` sings at TIME 0, the `mom` sings at TIME 19000, then the `dad` sings at TIME 38000... etc. Play around with it to see how it fits your song!
