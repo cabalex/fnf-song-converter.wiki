@@ -14,5 +14,20 @@ If you don't have the project already, you can [remix the original project](http
 
 ***
 
+# FAQ
+#### Custom note types (e.g. Tricky mod?)
+- I'm not implementing these, nor will I show you how to do it- it's outside the scope of the project due to how inconsistent extra note types can be. You'll have to make them yourself or get it from a project that already has it.
+
+#### What is the format of the converted Scratch beatmaps?
+- ? = notes `?_<timing>_<note type 0-7>_<length>` (Note that the sides are constant, 0-3 will always go to one side and 4-7 the other, regardless of mustHitSection)
+- \# = sections `#<mustHitSection true/false>_<timing>`
+
+#### How can I get the assets for my character from the game files? I'm making a mod.
+- You can use my [XML Unpacker](https://gist.github.com/cabalex/931885371f20a226e4c6a3391e2d3982). You'll need Python with os, PIL, BeautifulSoup, lxml, and re installed. Install these with pip after installing Python with `pip install os pillow bs4 lxml re` (or you can use Google Colab).
+
+***
+
 Need help and can't find a clear answer in any guide? [Ask on my profile](https://scratch.mit.edu/users/cabalex).
 Found a bug with the converter? [Report it](https://github.com/cabalex/fnf-song-converter/issues)!
+
+*Please ask clear and concise questions (I won't make your entire mod for you). I've moved onto other projects, so support may be sparse.*
