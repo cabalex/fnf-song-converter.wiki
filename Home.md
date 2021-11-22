@@ -18,6 +18,9 @@ If you don't have the project already, you can [remix the original project](http
 #### Custom note types (e.g. Tricky mod?)
 - I'm not implementing these, nor will I show you how to do it- it's outside the scope of the project due to how inconsistent extra note types can be. You'll have to make them yourself or get it from a project that already has it.
 
+#### What about hurt notes?
+- See above (it's not built into the original game, mods handle it inconsistently). If you're building these into your project (or using someone that has already built this feature in), make sure you set the "Extended note handling" to "allow all notes" to prevent truncation.
+
 #### What is the format of the converted Scratch beatmaps?
 - ? = notes `?_<timing>_<note type 0-7>_<length>` (Note that the sides are constant, 0-3 will always go to one side and 4-7 the other, regardless of mustHitSection)
 - \# = sections `#<mustHitSection true/false>_<timing>`
