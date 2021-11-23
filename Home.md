@@ -25,6 +25,13 @@ If you don't have the project already, you can [remix the original project](http
 - ? = notes `?_<timing>_<note type 0-7>_<length>` (Note that the sides are constant, 0-3 will always go to one side and 4-7 the other, regardless of mustHitSection)
 - \# = sections `#<mustHitSection true/false>_<timing>`
 
+#### What do the "Extended Note Handling" options mean?
+- Limit to default range (0-7) - Limits the notes to 0-7. Modded notes will be converted to be hittable notes by looping back to the vanilla range (using the modulo, or %, operator). This may not be what you want in all cases (e.g. Shaggy mod, where the "8th" middle note will just be the left arrow). **This ignores modified notes (e.g. hurt notes)**.
+- **Ignore unexpected notes** - Notes that are not vanilla (outside 0-7 or modified notes) will be ignored completely, and won't show up in the Scratch beatmap.
+- **Allow all notes (EXPERIMENTAL)** - Allows all notes as they are. Due to differences between how mods handle notes outside the vanilla range, the Scratch project will not handle these notes by itself! You must implement it manually, or use a remix that has this built in. 
+- **Allow all notes without modifications (EXPERIMENTAL)** - Allows all notes without adapting their positions to 1P or 2P. Generally, you would want to check this if the mod does not add a multiple of 8 notes (4 for 1P, 4 for 2P). Modified note data will be placed at the end, separated by underscores.
+
+
 #### How can I get the assets for my character from the game files? I'm making a mod.
 - You can use my [XML Unpacker](https://gist.github.com/cabalex/931885371f20a226e4c6a3391e2d3982). You'll need Python with os, PIL, BeautifulSoup, lxml, and re installed. Install these with pip after installing Python with `pip install os pillow bs4 lxml re` (or you can use Google Colab).
 
