@@ -26,11 +26,20 @@ If you don't have the project already, you can [remix the original project](http
 - \# = sections `#<mustHitSection true/false>_<timing>`
 
 #### What do the "Extended Note Handling" options mean?
-- Limit to default range (0-7) - Limits the notes to 0-7. Modded notes will be converted to be hittable notes by looping back to the vanilla range (using the modulo, or %, operator). This may not be what you want in all cases (e.g. Shaggy mod, where the "8th" middle note will just be the left arrow). **This ignores modified notes (e.g. hurt notes)**.
-- **Ignore unexpected notes** - Notes that are not vanilla (outside 0-7 or modified notes) will be ignored completely, and won't show up in the Scratch beatmap.
-- **Allow all notes (EXPERIMENTAL)** - Allows all notes as they are. Due to differences between how mods handle notes outside the vanilla range, the Scratch project will not handle these notes by itself! You must implement it manually, or use a remix that has this built in. 
-- **Allow all notes without modifications (EXPERIMENTAL)** - Allows all notes without adapting their positions to 1P or 2P. Generally, you would want to check this if the mod does not add a multiple of 8 notes (4 for 1P, 4 for 2P). Modified note data will be placed at the end, separated by underscores.
+The converter offers plenty of ways to convert FNF charts into Scratch compatible formats. Due to the unstandardized nature of FNF charts, there are many different methods to convert your song.
 
+Some terminology:
+- "Modified notes" are notes that contain more than the usual 3 fields of data (note timing, type, length). Usually, mods that make modified notes such as hurt notes will use this.
+- "Outside 0-7 notes" are notes that are not the traditional 1P and 2P notes (left, right, up, down on both). Mods that have extra keys to press such as the Shaggy mod will use this.
+
+|supported natively by the Scratch project?|name|description|
+|-|-|-|
+|:white_check_mark:|Ignore unexpected notes (default)|Notes that are not vanilla (outside 0-7 or modified notes) will be ignored completely, and won't show up in the Scratch beatmap.|
+|:white_check_mark:|Limit to default range (0-7)|Limits the notes to 0-7. Modded notes will be converted to be hittable notes by looping back to the vanilla range (using the modulo, or %, operator). This may not be what you want in all cases (e.g. Shaggy mod, where the "8th" middle note will just be the left arrow). **This ignores modified notes (e.g. hurt notes)**.|
+|note types 0-7 only|Allow all notes, truncate extra data (EXPERIMENTAL)|Allows all notes as they are. If there are modified notes, the converter will truncate them so they can be used in the base Scratch project (limiting data to timing, type, length).|
+|note types 0-7 only|Allow all notes without modifications, truncate extra data (EXPERIMENTAL)|Allows all notes without adapting their positions to 1P or 2P, truncating data to [timing, type, length] so they work with the base Scratch project. Generally, you would want to check this if the mod does not add a multiple of 8 notes (4 for 1P, 4 for 2P).|
+|:x:|Allow all notes (EXPERIMENTAL), include extra data|Allows all notes as they are. This _includes extra note data,_ meaning that the Scratch project will not handle these notes by itself. You must implement it manually, or use a remix that has this built in. Modified note data will be placed at the end, separated by underscores.|
+|:x:|Allow all notes without modifications (EXPERIMENTAL)|See the "without modifications" option above- it's the same, but this one includes extra data.|
 
 #### How can I get the assets for my character from the game files? I'm making a mod.
 - You can use my [XML Unpacker](https://gist.github.com/cabalex/931885371f20a226e4c6a3391e2d3982). You'll need Python with os, PIL, BeautifulSoup, lxml, and re installed. Install these with pip after installing Python with `pip install os pillow bs4 lxml re` (or you can use Google Colab).
