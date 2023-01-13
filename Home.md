@@ -13,8 +13,28 @@ If you don't have the project already, you can [remix the original project](http
 ## Custom Stages (coming soon)
 
 ***
+# Errors
+## "No beatmap loaded"
+This means the engine didn't detect any notes in your song. This is usually because:
+- **Your song list is completely blank:** You probably didn't load your beatmap in. [Try again from step 3](https://github.com/cabalex/fnf-song-converter/wiki/Making-and-Importing-New-Songs#step-3--importing-your-song-map).
+- **You didn't configure the song properly:** [Try redoing Step 4](https://github.com/cabalex/fnf-song-converter/wiki/Making-and-Importing-New-Songs#step-4--configuring-the-rest) and try again. Ensure the loadSong block is taking *your own song list*.
+- **There just aren't any notes in your song:** the game is pretty boring without notes, after all.
+
+If you're still stuck, please try asking on my profile. If your downloaded TXT file from the converter is completely empty (or you believe it is an issue with the converter), please [open an issue](https://github.com/cabalex/fnf-song-converter/issues).
+
+## "Beatmap is invalid"
+This means the engine couldn't parse your beatmap properly. This usually means you didn't convert it to the format the Scratch project supports, or you put invalid data into the list.
+
+## "2P not set"
+This means you didn't set 2P properly for your song. [Ensure you did Step 4 properly](https://github.com/cabalex/fnf-song-converter/wiki/Making-and-Importing-New-Songs#step-4--configuring-the-rest) and try again.
 
 # FAQ
+
+#### Why won't you respond to my issue/help request/etc?
+- Unfortunately, I've pretty much moved on from this project at this point, so help from me will be limited. However, don't be afraid to ask the community for help! They're actually more experienced with my engine than I am (lol).
+
+_I will close any issues on this repository not related to the converter, so please do not ask for help here (you won't get it)._
+
 #### Custom note types (e.g. Tricky mod?)
 - I'm not implementing these, nor will I show you how to do it- it's outside the scope of the project due to how inconsistent extra note types can be. You'll have to make them yourself or get it from a project that already has it.
 
@@ -48,5 +68,3 @@ Some terminology:
 
 Need help and can't find a clear answer in any guide? [Ask on my profile](https://scratch.mit.edu/users/cabalex).
 Found a bug with the converter? [Report it](https://github.com/cabalex/fnf-song-converter/issues)!
-
-*Please ask clear and concise questions (I won't make your entire mod for you). I've moved onto other projects, so support may be sparse.*
